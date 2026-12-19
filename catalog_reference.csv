@@ -1,0 +1,42 @@
+item_code,item_name,item_group,reference_price_php,currency
+PZ01-PPRNI-S,Pepperoni Pizza-S,Pizzas,120,PHP
+PZ01-PPRNI-M,Pepperoni Pizza-M,Pizzas,160,PHP
+PZ01-PPRNI-L,Pepperoni Pizza-L,Pizzas,200,PHP
+PZ02-MRGRT-S,Margherita Pizza-S,Pizzas,120,PHP
+PZ02-MRGRT-M,Margherita Pizza-M,Pizzas,160,PHP
+PZ02-MRGRT-L,Margherita Pizza-L,Pizzas,200,PHP
+PZ03-HWANN-S,Hawaiian Pizza-S,Pizzas,140,PHP
+PZ03-HWANN-M,Hawaiian Pizza-M,Pizzas,180,PHP
+PZ03-HWANN-L,Hawaiian Pizza-L,Pizzas,220,PHP
+PZ04-CMSPN-S,Creamy Spinach Pizza-S,Pizzas,130,PHP
+PZ04-CMSPN-M,Creamy Spinach Pizza-M,Pizzas,190,PHP
+PZ04-CMSPN-L,Creamy Spinach Pizza-L,Pizzas,230,PHP
+PZ05-FRCHZ-S,4-Cheese Pizza-S,Pizzas,130,PHP
+PZ05-FRCHZ-M,4-Cheese Pizza-M,Pizzas,190,PHP
+PZ05-FRCHZ-L,4-Cheese Pizza-L,Pizzas,230,PHP
+PZ06-ALLMT-S,All-Meat Pizza-S,Pizzas,135,PHP
+PZ06-ALLMT-M,All-Meat Pizza-M,Pizzas,195,PHP
+PZ06-ALLMT-L,All-Meat Pizza-L,Pizzas,235,PHP
+PZ07-SPRMC-S,Supreme Combo Pizza-S,Pizzas,160,PHP
+PZ07-SPRMC-M,Supreme Combo Pizza-M,Pizzas,220,PHP
+PZ07-SPRMC-L,Supreme Combo Pizza-L,Pizzas,280,PHP
+CK-S,Coke-S,Drinks,40,PHP
+CK-M,Coke-M,Drinks,55,PHP
+CK-L,Coke-L,Drinks,70,PHP
+CK-XL,Coke-XL,Drinks,85,PHP
+CKZ-S,Coke Zero-S,Drinks,40,PHP
+CKZ-M,Coke Zero-M,Drinks,55,PHP
+CKZ-L,Coke Zero-L,Drinks,70,PHP
+CKZ-XL,Coke Zero-XL,Drinks,85,PHP
+SP-S,Sprite-S,Drinks,40,PHP
+SP-M,Sprite-M,Drinks,55,PHP
+SP-L,Sprite-L,Drinks,70,PHP
+SP-XL,Sprite-XL,Drinks,85,PHP
+RY-S,Royal-S,Drinks,40,PHP
+RY-M,Royal-M,Drinks,55,PHP
+RY-L,Royal-L,Drinks,70,PHP
+RY-XL,Royal-XL,Drinks,85,PHP
+IT-S,Iced Tea-S,Drinks,40,PHP
+IT-M,Iced Tea-M,Drinks,55,PHP
+IT-L,Iced Tea-L,Drinks,70,PHP
+IT-XL,Iced Tea-XL,Drinks,85,PHP

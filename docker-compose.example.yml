@@ -1,0 +1,18 @@
+# Newly generated local reproduction example, not the deployed Compose file.
+# Restore the real ERP synchronization module before use in a live environment.
+services:
+  backend:
+    build: .
+    container_name: geek-backend
+    env_file:
+      - .env
+    environment:
+      PORT: 3000
+      ERP_URL: ${ERP_URL:-http://host.docker.internal:8080}
+    ports:
+      - "3000:3000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./orders.json:/app/orders.json
+

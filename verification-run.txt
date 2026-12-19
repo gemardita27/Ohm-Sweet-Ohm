@@ -1,0 +1,20 @@
+LOCAL PACKAGING CHECKS · 19 DECEMBER 2026
+PASS  Latest kiosk ZIP extracted; app source and public assets compared with existing current kiosk checkout.
+NOTE  package-lock.json in existing checkout differs from uploaded archive; archive lock retained in package. Build/lint executed on existing checkout with installed dependencies (not a clean npm ci).
+PASS  npm run build (Vite v8.4.2, exit 0)
+PASS  npm run lint (ESLint exit 0)
+PASS  node --check backend/server.js
+PASS  node --check backend/erp-sync.js (new fallback, not live ERP connector)
+PASS  node --check kitchen/app.js
+PASS  node --check cashier/index.html inline script (extracted)
+PASS  node --check display/app.js (new reference)
+PASS  node --check database/init-orders.js
+PASS  Architecture.svg parsed as XML, width 1200 height 770
+PASS  41 variant reference rows generated from kiosk sampleMenu.js
+PASS  No live .env or orders.json, node_modules, old Kong backups included
+NOT RUN  Live ERP accounting, current staff authorization, or multi-machine end-to-end acceptance
+NOT RUN  Original display and backend ERP connector unavailable; no claim they were recovered
+BLOCKED  Original screenshot byte transfer; evidence manifest links to submitted originals (attach manually)
+
+Note: syntax and build checks do not prove functional integration.
+

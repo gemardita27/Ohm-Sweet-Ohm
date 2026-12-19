@@ -1,0 +1,22 @@
+USER-SUPPLIED HOST TERMINAL EVIDENCE · 19 DECEMBER 2026
+Abridged transcript of the relevant active services, as pasted by the host operator.
+No new commands were run against this host in the packaging workspace.
+
+> docker ps --format "{{.Names}} {{.Image}} {{.Ports}}"
+geek-backend geek-microservices-backend 0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+geek-kong kong:3.7 0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp
+frappe_docker-frontend-1 geek-erpnext:16.53.0 0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp
+frappe_docker-queue-long-1 geek-erpnext:16.53.0
+frappe_docker-backend-1 geek-erpnext:16.53.0
+frappe_docker-scheduler-1 geek-erpnext:16.53.0
+frappe_docker-queue-short-1 geek-erpnext:16.53.0
+frappe_docker-websocket-1 geek-erpnext:16.53.0
+geek-app-builder frappe/erpnext:v16.53.0
+frappe_docker-redis-queue-1 redis:6.2-alpine 6379/tcp
+frappe_docker-redis-cache-1 redis:6.2-alpine 6379/tcp
+frappe_docker-db-1 mariadb:11.8 3306/tcp
+
+> docker inspect geek-kong --format '{{json .Mounts}}'
+Verified by supplied output: a read-only bind of the active kong.yml to /kong/kong.yml (host user directory omitted).
+Old/backup Kong containers omitted for current-source-only submission.
+

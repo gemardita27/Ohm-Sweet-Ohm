@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ohms Sweet Ohm | Kitchen Display</title>
+
+<link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+<header class="kds-header">
+
+<div class="brand">
+
+<div class="brand-logo">Ω</div>
+
+<div>
+<h1>Ohms Sweet Ohm<span>.</span></h1>
+<p>PIZZERIA &amp; SODA</p>
+</div>
+
+</div>
+
+<div class="header-controls">
+
+<span id="status-banner">
+                 Kitchen Display: ON
+</span>
+
+<label class="kds-switch">
+<input type="checkbox"
+                        id="kds-toggle"
+                        aria-label="Enable kitchen display"
+                        checked>
+<span class="slider"></span>
+</label>
+
+</div>
+
+</header>
+
+<main class="main-container">
+
+<!-- HERO BANNER -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<p class="eyebrow">
+                     FRESHLY MADE • SERVED WITH CARE
+</p>
+
+<h2>
+                     Kitchen<br>
+<em>Display System.</em>
+</h2>
+
+<p class="hero-description">
+                     Manage paid orders and prepare every dish with care.
+</p>
+
+</div>
+
+<div class="hero-decoration">Ω</div>
+
+<div class="checker-pattern"></div>
+
+</section>
+
+<!-- ORDER STATISTICS -->
+
+<section class="statistics">
+
+<div class="stat-card">
+
+<span>Received Orders</span>
+
+<strong id="received-count">0</strong>
+
+<small>Waiting for preparation</small>
+
+</div>
+
+<div class="stat-card">
+
+<span>Preparing Orders</span>
+
+<strong id="preparing-count">0</strong>
+
+<small>Currently in the kitchen</small>
+
+</div>
+
+<div class="stat-card">
+
+<span>Ready Orders</span>
+
+<strong id="ready-count">0</strong>
+
+<small>Ready for serving</small>
+
+</div>
+
+</section>
+
+<!-- KONG GATEWAY -->
+
+<section class="kong-bar">
+
+<div class="section-heading">
+
+<div>
+
+<p class="section-label">
+                         SYSTEM CONNECTION
+</p>
+
+<h2>Kong Gateway</h2>
+
+</div>
+
+<span
+                     id="kong-status-badge"
+                     class="kong-badge disconnected">
+
+                     Kong: Disconnected
+
+</span>
+
+</div>
+
+<div class="kong-fields">
+
+<div class="field">
+
+<label for="kong-url-input">
+                         Gateway URL
+</label>
+
+<input
+                         type="text"
+                         id="kong-url-input"
+                         value="http://100.115.196.111:8000"
+                         placeholder="http://100.115.196.111:8000"
+                         autocomplete="off"
+                         spellcheck="false">
+
+</div>
+
+<div class="field">
+
+<label for="kong-path-input">
+                         Kitchen API Path
+</label>
+
+<input
+                         type="text"
+                         id="kong-path-input"
+                         value="/api/v1/kitchen/orders"
+                         placeholder="/api/v1/kitchen/orders"
+                         autocomplete="off"
+                         spellcheck="false">
+
+</div>
+
+<button
+                     type="button"
+                     id="kong-connect-btn">
+
+                     Connect Kong
+
+</button>
+
+</div>
+
+<small id="kong-status-detail">
+                 Connecting to Kong Gateway...
+</small>
+
+</section>
+
+<!-- LIVE ORDER QUEUE -->
+
+<section class="queue-section">
+
+<div class="section-heading">
+
+<div>
+
+<p class="section-label">
+                         LIVE KITCHEN ORDERS
+</p>
+
+<h2>Order Queue</h2>
+
+</div>
+
+<button
+                     type="button"
+                     id="refresh-btn">
+
+                     ↻ Refresh Orders
+
+</button>
+
+</div>
+
+<section
+                 id="queue"
+                 class="queue-grid"
+                 aria-live="polite">
+
+<div class="empty-state">
+
+<span>Ω</span>
+
+<h3>Loading orders...</h3>
+
+<p>
+                         Connecting to the kitchen service.
+</p>
+
+</div>
+
+</section>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div>
+
+<strong>OHMS SWEET OHM</strong>
+
+<p>Pizzeria &amp; Soda</p>
+
+</div>
+
+<div class="footer-right">
+
+<p>Kitchen Display System</p>
+
+<small>
+                     Member 5 • Live Order Management
+</small>
+
+</div>
+
+</footer>
+
+</main>
+
+<script src="./app.js"></script>
+
+</body>
+</html>
